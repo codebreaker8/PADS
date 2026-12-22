@@ -19,7 +19,7 @@ window.STORE_CONFIG = {
     tagline: "Better Products, Better Lifestyle",
     currency: "₹",
     orderPrefix: "FM",
-    whatsapp: "919999999999", // TODO: Update with your real WhatsApp number (country code + 10 digits)
+    whatsapp: "9274916325", // TODO: Update with your real WhatsApp number (country code + 10 digits)
     website: "femeliamart.com",
     b2bWebsite: "femeliamart.in",
     email: "femeliamart@gmail.com",
